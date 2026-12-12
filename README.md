@@ -39,6 +39,11 @@ Instagram's page loads. Both finish in the same downloader, which writes files u
 `downloads/images/` or `downloads/videos/`, names them after the post shortcode, keeps
 existing files and deletes incomplete ones.
 
+![The two scraper routes: a reel URL or a keyword in, files on disk out.](docs/figures/fig-instagram-scraper.png)
+
+The diagram above is the original sketch of the two routes, drawn before the CLI; the
+commands in [Run](#run) are the current way to use them.
+
 [How the two routes work](docs/usage.md) has the details: what the session value is used
 for, what the browser profile stores, and which media types the downloader accepts.
 
