@@ -1,4 +1,4 @@
-# gimy
+# Instagram media scraper
 
 Scripts that pull media off Instagram, plus the video pitch that came with the idea.
 
