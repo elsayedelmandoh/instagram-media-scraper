@@ -154,9 +154,7 @@ a live account.
   as a test: if the post JSON has changed, `scan` reports an unsupported post response
   rather than writing a wrong file.
 
-There is no hosted demo. The
-[project page on Hugging Face](https://huggingface.co/spaces/elsayedelmandoh/instagram-media-scraper)
-is a static overview of the repository, not a running scraper.
+There is no hosted demo, and no project page to visit: this repository is the record of the work.
 
 ## Repository layout
 
