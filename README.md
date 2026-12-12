@@ -1,5 +1,8 @@
 # Instagram media scraper
 
+Live demo: https://huggingface.co/spaces/elsayedelmandoh/instagram-media-scraper — a placeholder page for now; nothing runs there yet.
+
+
 Scripts that pull media off Instagram, plus the video pitch that came with the idea.
 
 ## Figure
